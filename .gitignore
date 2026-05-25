@@ -95,3 +95,5 @@ site/
 
 # Cached vendor binaries/assets for the website build (Tailwind CLI, Mermaid, fonts).
 scripts/.vendor-cache/
+
+!.claude/agents/
